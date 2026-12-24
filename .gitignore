@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local vector database
+chroma_db/
+
+# OS / editor
+.DS_Store
+.vscode/
