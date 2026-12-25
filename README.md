@@ -1,4 +1,4 @@
-# AI-Powered Knowledge Base (Week 2)
+# AI-Powered Knowledge Base
 
 A beginner-friendly Retrieval-Augmented Generation (RAG) application. Upload PDF documents, index their content in ChromaDB, ask questions, and receive answers grounded in the PDFs with source page references.
 
